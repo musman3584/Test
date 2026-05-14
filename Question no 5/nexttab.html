@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            width: 100vw;
+            height: 100vh;
+            background-color: rgb(29, 29, 29);
+        }
+        h1{
+            color: white;
+        }
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        .firstpart{
+            margin: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        .firstline{
+            width: 1000px;
+            height: 3px;
+            background-color: rgb(255, 255, 255);
+            border-radius: 5px;
+        }
+        .box{
+            width: 200px;
+            height: 200px;
+            background-color: rgb(137, 137, 202);
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+              background-color: royalblue;
+            transition: transform 3s ease;
+         }
+         .box:hover{
+             transform: rotateY(180deg);
+         }
+        .secondpart{
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        .secondline{
+            width: 500px;
+            height: 3px;
+            background-color: rgb(255, 255, 255);
+            border-radius: 5px;
+        }
+         .progresscontainer {
+        width: 400px;
+        background-color: #686161;
+        border-radius: 20px;
+        height: 25px;
+        overflow: hidden;
+        }
+        .progressbar {
+        height: 25px;
+        background-color: #4caf50;
+        border-radius: 20px;
+        /* transition: width 0.5s ease; */
+        }
+        .buttun{
+            height: 50px;
+            width: 200px;
+            border-radius: 10px;
+            text-decoration: none;
+             /* background-color: royalblue; */
+             display: flex;
+             justify-content: center;
+             align-items: center;
+        }
+        a{
+             text-decoration: none;
+            /* color: white; */
+        }
+    </style>
+</head>
+<body>
+    <div class="firstpart">
+        <div class="firstheading">
+            <h1>3D Card Flip</h1>
+        </div>
+        <div class="firstline">
+
+        </div>
+        <div class="box">
+            Front Side
+        </div>
+        <div class="secondpart">
+        <div class="secondheading">
+            <h1>Progress Bar</h1>
+        </div>
+        <div class="secondline">
+
+        </div>
+        <div class="progresscontainer">
+         <div class="progressbar" style="width: 50%;"></div>
+</div>
+    </div>
+    <div class="buttun">
+            <button>
+                <a href="http://127.0.0.1:5500/index.html">Switch to Light Mode</a>
+            </button>
+        </a>
+    </div>
+</body>
+</html>

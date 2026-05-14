@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.maincontainer {
+    background-color: #3498db; 
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.registercard {
+    background-color: #e3f2fd; 
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 25px;
+    color: #333;
+}
+fieldset {
+    border: 1px solid #e74c3c; 
+    border-radius: 8px;
+    margin-bottom: 15px;
+    padding: 0 10px;
+    text-align: left;
+}
+legend {
+    font-size: 10px;
+    padding: 5px;
+    color: #555;
+}
+
+input{
+    width: 100%;
+    border: none;
+    background: transparent;
+    padding: 10px;
+    outline: none;
+}
+.radiogroup {
+    display: flex;
+    justify-content: space-around;
+    margin: 15px;
+    color: #333;
+    
+}
+
+.radiogroup label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 15px;
+}
+.countryselect {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+.submitbutton {
+    width: 100%;
+    padding: 12px;
+    background-color: #1a8cc3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.submitbutton:hover {
+    background-color: #147aa8;
+}
+    </style>
+</head>
+<body>
+    <div class="maincontainer">
+        <form class="registercard">
+            <h1>Register</h1>
+
+            <fieldset>
+                <legend>Full Name</legend>
+                <input type="text">
+            </fieldset>
+
+            <fieldset>
+                <legend>Email</legend>
+                <input type="email">
+            </fieldset>
+
+            <fieldset>
+                <legend>Password</legend>
+                <input type="password">
+            </fieldset>
+
+            <fieldset>
+                <input type="date">
+            </fieldset>
+
+            <div class="radiogroup">
+                <label><input type="radio" name="gender" value="male"> Male</label>
+                <label><input type="radio" name="gender" value="female"> Female</label>
+                <label><input type="radio" name="gender" value="other"> Other</label>
+            </div>
+
+            <select class="countryselect">
+                <option value="" disabled selected>Select Country</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+                <option value="pk">Pakistan</option>
+                 <option value="india">India</option>
+                 <option value="afghanistan">Afghanistan</option>
+            </select>
+
+            <button type="submit" class="submitbutton">Submit</button>
+        </form>
+    </div>
+</body>
+</html>

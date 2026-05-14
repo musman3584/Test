@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100vw;
+            height: 100vh;
+            background-color: antiquewhite;
+        }
+        .navbar{
+            width: 100%;
+            height: 7%;
+            background-color: black;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+        .left{
+            color: white;
+            display: flex;
+            align-items: center;
+            margin-left: 10px;
+            
+        }
+        .menu{
+            display: flex;
+            list-style: none;
+            gap: 15px;
+        }
+        .mid{
+            color: white;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 10px;
+        }
+        a{
+            color: white;
+            text-decoration: none;
+        }
+        .right{
+            color: white;
+            display: flex;
+            align-items: center;
+            margin-right: 10px;
+        }
+        @media(max-width:600px)
+        {
+            .navbar{
+                flex-direction: column;
+                height:100%;
+                justify-content: start;
+            }
+            .firstbutton{
+                width: 100%;
+                margin-left: 10px;
+                margin-right: 10px;
+                flex-direction: column;
+            }
+            .menu{
+                flex-direction: column;
+                background-color: rgb(61, 60, 60);
+                color: white;
+                text-decoration: none;
+                width: 100%;
+            }
+            .secondbutton{
+                display: none;
+            }
+            .mid{
+                flex-direction: column;
+            }
+            .left{
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <div class="left">
+                My Site
+            </div>
+            <div class="mid">
+               <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+</ul>
+                <button class="firstbutton">Login</button>
+            </div>
+            <div class="right">
+                <button class="secondbutton">Login</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
